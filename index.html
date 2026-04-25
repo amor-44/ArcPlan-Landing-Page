@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth scolol-pt-24">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-project</title>
+  </head>
+  <body>
+    <header class="bg-main text-sec relative px-3 py-4  md:px-16 md:py-6 lg:py-4 overflow-hidden font-cairo">
+      
+      <nav class="flex justify-between items-center relative">
+        <div class="text-2xl font-bold border-4">
+          ArcPlan Group</div>
+          <button id="menu-btn" class="lg:hidden">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+          <ul id="menu" class="hidden absolute top-full left-0 w-full bg-main z-50 flex-col items-center gap-6 py-8 shadow-2xl lg:static lg:w-auto lg:flex lg:flex-row lg:shadow-none lg:py-0">          <li><a href="#" class="hover:text-gray-200 transition">Home</a></li>
+          <li><a href="#category" class="hover:text-gray-200 transition">Category</a></li>
+          <li><a href="#courses" class="hover:text-gray-200 transition">Courses</a></li>
+          <li><a href="#ins" class="hover:text-gray-200 transition">Instructors</a></li>
+          <li><a href="#blog" class="hover:text-gray-200 transition">Blogs</a></li>
+          <li><a href="#about"  class="hover:text-gray-200 transition">About Us</a></li>
+        </ul>
+        <div class="flex gap-3 md:gap-6 items-center">
+        <a href="#" class="flex items-center gap-1">
+          <img src="/icons/Account.svg" class="w-5 h-5 cursor-pointer" alt="Account">
+          <span class="hidden md:block font-medium">Account</span>
+        </a>
+        <a href="#" class="flex items-center gap-1">
+          <img src="/icons/cart-shopping.svg" class="w-5 h-5 cursor-pointer" alt="Cart">
+          <span class="hidden md:block font-medium">Cart</span>
+        </a>
+      </div>
+      </nav>
+      <div class="flex flex-col lg:flex-row items-center justify-between px-4 md:px-16 py-12 lg:py-20">
+        <div class="lg:w-1/2 text-sec mb-12 lg:mb-20 lg:-mt-40">
+          <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+            The joy of learing <br> and teaching
+          </h1>
+          <p class="text-lg opacity-90 mb-10 max-w-lg">
+            An integrated platform for students and trainers - where passion meets knowledge!
+          </p>
+          <div class="flex flex-wrap gap-5">
+            <a href="#" class="bg-sec text-main font-bold px-5 rounded-md hover:shadow-lg transition">
+              Register
+            </a>
+            <a href="#" class="bg-transparent border border-sec text-sec px-5 rounded-md hover:shadow-lg transition">
+              Courses
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:w-1/2 relative flex justify-center lg:justify-end">
+          <img src="/images/lovely-teenage-girl.png" alt="hero section"
+            class="w-[85%] sm:w-[70%] lg:w[90%] max-w-lg relative z-10">
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-0 w-full overflow-hidden ">
+    <svg class="block w-full h-[50px] md:h-[120px]" viewBox="0 0 1440 120" preserveAspectRatio="none">
+      <path d="M0,120 L1440,120 L1440,0 C1120,120 320,120 0,0 Z" fill="#ffffff"></path>
+    </svg>
+  </div>
+    </header>
+
+    <section id="category" class="py-16 px-6 md:px-16 bg-sec">
+      <div class="container mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">Browse Top Category</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div class="bg-[#FFE0D7] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/design1.svg" alt="Design" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Design</span>
+          </div>
+          <div class="bg-[#D3F2D6] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/Health.svg" alt="Health" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Health& <br> Fitness</span>
+          </div>
+          <div class="bg-[#DDDCFF] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/Marketing.svg" alt="Marketing" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Marketing </span>
+          </div>
+          <div class="bg-[#F9DADA] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/Programming.svg" alt="Programming" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Programming </span>
+          </div>
+          <div class="bg-[#65BEFF] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/Work.svg" alt="Work" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Work</span>
+          </div>
+          <div class="bg-[#FF7BBC] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/AI.svg" alt="AI" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Artificial <br> inteligence</span>
+          </div>
+          <div class="bg-[#CCCCCC] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/Academic.svg" alt="Academic" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">Academic </span>
+          </div>
+          <div class="bg-[#FFE8D2] p-4 flex items-center gap-4 cursor-pointer hover:scale-105 transition duration-300">
+            <div class="bg-sec w-14 h-14 flex justify-center items-center shadow-sm">
+              <img src="public/icons/LifeStyle.svg" alt="LifeStyle" class="w-6 h-6">
+            </div>
+            <span class="font-medium text-gray-800">LifeStyle</span>
+          </div>
+        </div>
+        <div class="text-center mt-12 text-sm text-gray-500 font-medium">
+          We have more category & subcategory.
+          <a href="#" class="text-main ml-1 hover:underline inline-flex items-center gap-1">
+            Browse All
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="courses" class="py-16 px-6 md:px-16 bg-section">
+      <div class="container mx-auto">
+        <h2 class="text-center text-3xl font-bold md:text-4xl mb-12">Courses</h2>
+        
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/Rectangle 1086.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Design</span>
+              <h3 class="text-lg mb-4">Typography in web design:<br>Enhancing UI/UX web apps</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="public/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/Course Images.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Programming</span>
+              <h3 class="text-lg mb-4">Learn Python Programming Masterclass</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="public/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/Course Marketing.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Marketing</span>
+              <h3 class="text-lg mb-4">Ultimate AWS Certified Solutions Architect Associate 2021</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="public/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/Rectangle 1093.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Styding</span>
+              <h3 class="text-lg mb-4">How to manage time</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="public/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/Course Images programming.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Programming</span>
+              <h3 class="text-lg mb-4">React - The Complete Guide 2024</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="public/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="public/images/IT.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">IT & Software</span>
+              <h3 class="text-lg mb-4">Learn Ethical Hacking From Scratch 2024</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="/images/design.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Design</span>
+              <h3 class="text-lg mb-4">Complete Blender Creator: Learn 3D Modelling for Beginners</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="bg-sec flex flex-col shadow-sm hover:shadow-lg transition-shadow duration-300">
+            <img src="/images/Course Images design2.png" alt="Course" class="w-full h-48 object-cover">
+            <div class="p-5 flex flex-col flex-grow">
+              <span class="bg-[#FFE0D7] text-main px-7 py-1 rounded-md mb-3 self-start">Design</span>
+              <h3 class="text-lg mb-4">Learn UI/UX design 2025</h3>
+              <div class="mt-auto">
+                <div class="flex justify-between items-center mb-3">
+                  <div>Beginner</div>
+                  <div class="flex items-center gap-2">
+                    <img src="/icons/clock.svg" class="w-4 h-4" alt="Course"> 3 hours 32 minutes
+                  </div>
+                </div>
+                <a href="#" class="bg-main text-sec flex justify-center w-full text-center p-2 rounded hover:bg-orange-600 transition">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="flex justify-center mt-12">
+        <a href="#" class="bg-[#FEEAE5] text-main font-bold py-3 px-6 rounded-md hover:bg-orange-200 transition inline-flex items-center gap-2">
+          Browse All Course
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+        </a>
+      </div>
+
+    </section>
+
+    <section id="ins" class="py-16 px-6 md:px-16 bg-sec">
+      <div class="container mx-auto">
+
+        <h2 class="text-3xl md:text-4xl text-center mb-12">
+          Top Class Instructor
+        </h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+          <div class="bg-sec border border-gray-200 flex flex-col h-full">
+
+            <img src="public/images/Senior Desigener.png" class="w-full object-cover" alt="Instractur">
+            <div class="p-5 text-center flex flex-col grow">
+              <h3 class="text-2xl ">Ahmed Salem</h3>
+              <p class="text-gray-400">Senior Product Designer</p>
+            </div>
+
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center">
+              <div class="flex items-center gap-1 text-sm font-medium text-gray-700">
+                <span class="text-main text-lg leading-none">★</span>
+              </div>
+
+              <div class="flex gap-2 items-center">
+                <a href="#"><img src="public/icons/Vector face.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group linked.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group insta.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group x.svg" alt=""></a>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-sec border border-gray-200 flex flex-col h-full">
+
+            <img src="public/images/Senior Developer.png" class="w-full object-cover" alt="Instractur">
+            <div class="p-5 text-center flex flex-col grow">
+              <h3 class="text-2xl ">Amr Ahmed</h3>
+              <p class="text-gray-400">Senior Developer</p>
+            </div>
+
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center">
+              <div class="flex items-center gap-1 text-sm font-medium text-gray-700">
+                <span class="text-main text-lg leading-none">★</span>
+              </div>
+
+              <div class="flex gap-2 items-center">
+                <a href="#"><img src="public/icons/Vector face.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group linked.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group insta.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group x.svg" alt=""></a>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-sec border border-gray-200 flex flex-col h-full">
+
+            <img src="public/images/flutter.png" class="w-full object-cover" alt="Instractur">
+            <div class="p-5 text-center flex flex-col grow">
+              <h3 class="text-2xl ">Khaled Mhammed</h3>
+              <p class="text-gray-400">Senior Flutter</p>
+            </div>
+
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center">
+              <div class="flex items-center gap-1 text-sm font-medium text-gray-700">
+                <span class="text-main text-lg leading-none">★</span>
+              </div>
+
+              <div class="flex gap-2 items-center">
+                <a href="#"><img src="public/icons/Vector face.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group linked.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group insta.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group x.svg" alt=""></a>
+              </div>
+
+            </div>
+          </div>
+          <div class="bg-sec border border-gray-200 flex flex-col h-full">
+
+            <img src="public/images/lead dev.png" class="w-full object-cover" alt="Instractur">
+            <div class="p-5 text-center flex flex-col grow">
+              <h3 class="text-2xl ">Sara Mhammed</h3>
+              <p class="text-gray-400">Lead Developer</p>
+            </div>
+
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center">
+              <div class="flex items-center gap-1 text-sm font-medium text-gray-700">
+                <span class="text-main text-lg leading-none">★</span>
+              </div>
+
+              <div class="flex gap-2 items-center">
+                <a href="#"><img src="public/icons/Vector face.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group linked.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group insta.svg" alt=""></a>
+                <a href="#"><img src="public/icons/Group x.svg" alt=""></a>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-12 flex flex-col items-center gap-6">
+        <a href="#" class="bg-[#FFEEE8] px-10 py-4 text-main hover:bg-orange-200 transition inline-flex items-center gap-2">
+        More Instructors
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+      </a>
+
+      <p class="text-gray-500 text-sm md:text-base text-center">Thousands of students waiting for a instructor. Start teaching & earning now!.
+        <a href="#" class="text-main hover:underline inline-flex items-center gap-1 ml-1">Become Instructor
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+        </a>
+      </p>
+
+    </div>
+    </section>
+    
+    <section id="blog" class="py-16 px-6 md-px-16 bg-section">
+      <div class="container mx-auto">
+
+      <h2 class="text-3xl text-center md:text-4xl font-bold mb-12">Blog</h2>
+        <div>
+          <h2 class="text-md font-bold mb-2">Latest Blog</h2>
+          <p class="text-gray-600">Lorem ipsum dolor sit amet consectetur adipiscing eli mattis sit phasellus mollis sit aliquam sit nullam.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-8">
+          <div class="bg-white border border-gray-300 rounded-md">
+            <img src="public/images/Image (Replace) 1.png" class="w-full object-cover" alt="">
+
+            <h2 class="font-bold mt-3 ml-4 mb-6">Typography in web design: <br> Enhancing UI/UX web apps</h2>
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center ">
+              <span class="bg-[#FEEAE5] text-main text-xs font-bold px-3 py-1.5 rounded-md">
+                Design
+              </span>
+              <span class="text-sm text-gray-500 font-medium">
+                Jan 24, 2024
+              </span>
+            </div>
+          </div>
+          <div class="bg-white border border-gray-300 rounded-md">
+            <img src="public/images/Image (Replace) 2.png" class="w-full object-cover" alt="">
+
+            <h2 class="font-bold mt-3 ml-4 mb-6">Responsive design: Cross-device experience</h2>
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center ">
+              <span class="bg-[#FEEAE5] text-main text-xs font-bold px-3 py-1.5 rounded-md">
+                Design
+              </span>
+              <span class="text-sm text-gray-500 font-medium">
+                Jan 24, 2024
+              </span>
+            </div>
+          </div>
+          <div class="bg-white border border-gray-300 rounded-md">
+            <img src="public/images/Image (Replace)3.png" class="w-full object-cover" alt="">
+
+            <h2 class="font-bold mt-3 ml-4 mb-6">Web design best practices: Optimizing speed</h2>
+            <div class="mt-auto border-t border-gray-400 p-4 flex justify-between items-center ">
+              <span class="bg-[#FEEAE5] text-main text-xs font-bold px-3 py-1.5 rounded-md">
+                Design
+              </span>
+              <span class="text-sm text-gray-500 font-medium">
+                Jan 24, 2024
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <footer id="about" class="bg-main text-sec py-16">
+      <div class="container mx-auto px-4 md:px-16">
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12">
+
+          <div class="flex flex-col items-start">
+            <img src="public/icons/Frame 1984078686.svg"  alt="logo">
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-6">About us</h3>
+            <p class="text-white/80 text-sm leading-loose">ArcPlan Group is a fully-featured learning management system that helps you to run your education business in several hours. This platform helps instructors to create professional education materials and helps students to learn from the best instructors.</p>
+          </div>
+
+          <div>
+            <h3 class="text-xl font-bold mb-2">Additional Links</h3>
+            <ul class="flex flex-col gap-3 text-white/80 text-sm">
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Login</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Register</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Blog</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Contact us</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Certificate validation</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Become instructor</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Terms & rules</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- About us</a></li>
+        </ul>
+          </div>
+
+          <div>
+        <h3 class="text-xl font-bold mb-2">Courses</h3>
+        <ul class="flex flex-col gap-3 text-white/80 text-sm">
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Programming</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Work</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Marketing</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Lifestyle</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Health & Fitness</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Academics</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Design</a></li>
+          <li><a href="#" class="hover:text-white hover:translate-x-2 transition block">- Artificial Intelligence</a></li>
+        </ul>
+      </div>
+
+        </div>
+
+        <div class="mt-16 flex flex-col md:flex-row items-center gap-6">
+      
+      <div class="h-px bg-white grow opacity-50 hidden md:block"></div>
+
+      <p class="text-sm font-bold text-center">
+        Copyright © 2026 Learnrock. All rights reserved
+      </p>
+
+      <div class="flex items-center gap-3">
+        <a href="https://www.facebook.com/amr.hesham.234617/" target="_blank" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-main transition">
+          <img src="public/icons/Vector face.svg" class="w-4 h-4" alt="FB">
+        </a>
+        <a href="https://www.linkedin.com/in/amr-hesham-10082a276/" target="_blank" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-main transition">
+          <img src="public/icons/Group linked.svg" class="w-4 h-4" alt="IN">
+        </a>
+        <a href="https://www.instagram.com/amr_hesham_4/" target="_blank" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-main transition">
+          <img src="public/icons/Group insta.svg" class="w-4 h-4" alt="IG">
+        </a>
+        <a href="#" target="_blank" class="w-8 h-8 rounded-full bg-white/20 flex items-center justify-center hover:bg-white hover:text-main transition">
+          <img src="public/icons/Group x.svg" class="w-4 h-4" alt="TW">
+        </a>
+      </div>
+
+      <div class="h-px bg-white grow opacity-50 hidden md:block"></div>
+
+    </div>
+
+      </div>
+    </footer>
+
+    <button id="scrollToTopBtn" class="fixed bottom-8 right-8 z-50 bg-main text-white p-3 rounded-full shadow-2xl transition-all duration-500 opacity-0 invisible translate-y-5 hover:bg-orange-600 hover:-translate-y-1 cursor-pointer">
+  <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7"></path>
+  </svg>
+</button>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
